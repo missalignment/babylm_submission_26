@@ -1,0 +1,13 @@
+/gpt2-custom/
+/gpt2-custom-final/
+/gpt2-zho/
+/gpt2-zho-pinyin/
+/gpt2-zho-zipf/
+/zho_default_ds/
+/zho_pinyin_ds/
+/zho_zipf_ds/
+/zho_zipf_mean_ds/
+/zho_default.tsv
+/zho_pinyin.tsv
+/zho_zipf.tsv
+/zho_zipf_mean.tsv
