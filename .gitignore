@@ -12,3 +12,11 @@
 /zho_zipf.tsv
 /zho_zipf_mean.tsv
 /.idea
+/gpt2-pinyin-6k/
+/gpt2-pinyin-10k/
+/gpt2-pinyin-10k-hanzi-opt/
+/gpt2-pinyin-13k/
+/gpt2-zho/
+/gpt2-zho-10k/
+/gpt2-zho-13k/
+/gpt2-zho-13k-pinyin-opt/
